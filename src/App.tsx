@@ -23,6 +23,7 @@ const ThankYou = lazy(() => import('./pages/ThankYou').then(m => ({ default: m.T
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy').then(m => ({ default: m.PrivacyPolicy })));
 const TermsOfService = lazy(() => import('./pages/TermsOfService').then(m => ({ default: m.TermsOfService })));
 const AcccCompliance = lazy(() => import('./pages/AcccCompliance').then(m => ({ default: m.AcccCompliance })));
+const NotFound = lazy(() => import('./pages/NotFound').then(m => ({ default: m.NotFound })));
 
 const SectionFallback: React.FC = () => (
   <div className="w-full py-16 flex items-center justify-center">
@@ -100,64 +101,74 @@ export default function App() {
     );
   }
 
+  // Root homepage
+  if (currentPath === '/' || currentPath === '') {
+    return (
+      <div className="min-h-screen bg-[#fffefb] text-[#404040] flex flex-col font-sans relative">
+        {/* Toast Notification Listener & PWA Install Manager */}
+        <ToastContainer />
+        <PwaInstallPrompt />
+
+        {/* Scroll progress bar */}
+        <ScrollProgressBar />
+
+        {/* Sticky Centered Logo Header */}
+        <Header />
+
+        {/* Main Landing Page Content */}
+        <main className="flex-1">
+          {/* Hero Section */}
+          <ScrollReveal>
+            <Hero />
+          </ScrollReveal>
+
+          {/* 9000+ Software Integration Marquee */}
+          <ScrollReveal delayMs={100}>
+            <TrustBar />
+          </ScrollReveal>
+
+          {/* Lazy Loaded Sections wrapped in Suspense */}
+          <Suspense fallback={<SectionFallback />}>
+            {/* Problem / Silent Revenue Leak Section */}
+            <ScrollReveal delayMs={100}>
+              <ProblemSection />
+            </ScrollReveal>
+
+            {/* Industry Specific ROI & Benefit Engine */}
+            <ScrollReveal delayMs={100}>
+              <IndustryRoiSection />
+            </ScrollReveal>
+
+            {/* Transparent Australian Pricing Packages */}
+            <ScrollReveal delayMs={100}>
+              <PricingSection />
+            </ScrollReveal>
+
+            {/* Frequently Asked Questions */}
+            <ScrollReveal delayMs={100}>
+              <FaqSection />
+            </ScrollReveal>
+
+            {/* Free 15-Minute Setup Session Booking Section */}
+            <ScrollReveal delayMs={100}>
+              <BookingSection />
+            </ScrollReveal>
+          </Suspense>
+        </main>
+
+        {/* Floating Back To Top button */}
+        <BackToTopButton />
+
+        {/* Footer */}
+        <Footer />
+      </div>
+    );
+  }
+
+  // 404 Not Found for any other path
   return (
-    <div className="min-h-screen bg-[#fffefb] text-[#404040] flex flex-col font-sans relative">
-      {/* Toast Notification Listener & PWA Install Manager */}
-      <ToastContainer />
-      <PwaInstallPrompt />
-
-      {/* Scroll progress bar */}
-      <ScrollProgressBar />
-
-      {/* Sticky Centered Logo Header */}
-      <Header />
-
-      {/* Main Landing Page Content */}
-      <main className="flex-1">
-        {/* Hero Section */}
-        <ScrollReveal>
-          <Hero />
-        </ScrollReveal>
-
-        {/* 9000+ Software Integration Marquee */}
-        <ScrollReveal delayMs={100}>
-          <TrustBar />
-        </ScrollReveal>
-
-        {/* Lazy Loaded Sections wrapped in Suspense */}
-        <Suspense fallback={<SectionFallback />}>
-          {/* Problem / Silent Revenue Leak Section */}
-          <ScrollReveal delayMs={100}>
-            <ProblemSection />
-          </ScrollReveal>
-
-          {/* Industry Specific ROI & Benefit Engine */}
-          <ScrollReveal delayMs={100}>
-            <IndustryRoiSection />
-          </ScrollReveal>
-
-          {/* Transparent Australian Pricing Packages */}
-          <ScrollReveal delayMs={100}>
-            <PricingSection />
-          </ScrollReveal>
-
-          {/* Frequently Asked Questions */}
-          <ScrollReveal delayMs={100}>
-            <FaqSection />
-          </ScrollReveal>
-
-          {/* Free 15-Minute Setup Session Booking Section */}
-          <ScrollReveal delayMs={100}>
-            <BookingSection />
-          </ScrollReveal>
-        </Suspense>
-      </main>
-
-      {/* Floating Back To Top button */}
-      <BackToTopButton />
-
-      {/* Footer */}
-      <Footer />
-    </div>
+    <Suspense fallback={<SectionFallback />}>
+      <NotFound />
+    </Suspense>
   );
 }
