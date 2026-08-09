@@ -8,7 +8,7 @@ export const AcccCompliance: React.FC = () => {
     description: 'Read Review Automation\'s official ACCC and Google Business Profile compliance statement. Zero review gating and 100% authentic customer reviews.',
     ogTitle: 'ACCC & Google Review Compliance Statement | Review Automation Australia',
     ogDescription: 'Official ACCC & Google Business Profile compliance statement. Review Automation delivers zero review gating, authentic customer feedback, and strict Australian regulatory compliance.',
-    noindex: true,
+    noindex: false,
   });
 
   return (
@@ -48,20 +48,20 @@ export const AcccCompliance: React.FC = () => {
             The ACCC strictly prohibits the practice of "review gating"—the act of selectively asking for public reviews only from customers you know had a positive experience, while actively preventing unhappy customers from leaving public feedback. Review Automation does not engage in, support, or facilitate review gating.
           </p>
 
-          <h2 className="text-xl font-extrabold text-[#404040]">How Our Internal Feedback Loop Works</h2>
+          <h2 className="text-xl font-extrabold text-[#404040]">How Our Direct Feedback Architecture Works</h2>
           <p className="text-sm leading-relaxed text-gray-700">
-            Our systems include an "Internal Feedback" or "Complaint Interceptor" feature. This is strictly an operational customer service tool, not a gating mechanism.
+            Our platform provides direct customer communication channels alongside public review requests.
           </p>
           
           <ul className="list-disc pl-5 text-sm leading-relaxed text-gray-700 space-y-2 font-medium">
             <li>
-              When a job is completed, businesses may use our platform to send an operational check-in message (via SMS or Email) to gauge overall satisfaction.
+              When a job or service is completed, an automated message (via SMS or Email) is sent containing a direct link to leave a public Google review.
             </li>
             <li>
-              This initial check-in is a private customer service interaction designed to help business owners resolve issues rapidly.
+              Every single customer receives the exact same direct opportunity to leave public feedback. No sentiment filtering or forced branching is performed.
             </li>
             <li>
-              It is not a request for a public review. Public review requests are handled in a separate, compliant workflow that does not selectively filter out customers based on their initial feedback score.
+              Customers are also provided with a direct private contact channel to reach management if they have questions or need customer service support.
             </li>
           </ul>
 

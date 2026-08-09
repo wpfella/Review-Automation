@@ -60,7 +60,7 @@ export const ProblemSection: React.FC = () => {
             </div>
           </div>
 
-          {/* Card 2: The Vocal Minority (Unhappy Clients -> Intercepted Privately) */}
+          {/* Card 2: The Vocal Minority (Direct Support & Resolution) */}
           <div className="bg-white rounded-2xl p-8 border-2 border-amber-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-amber-50 rounded-bl-full -mr-8 -mt-8 pointer-events-none group-hover:bg-amber-100/60 transition-colors" />
             <div>
@@ -68,35 +68,35 @@ export const ProblemSection: React.FC = () => {
                 <AlertTriangle className="w-6 h-6 text-amber-700" />
               </div>
               <div className="inline-block px-3 py-1 rounded-full bg-amber-100 text-amber-950 text-xs font-black uppercase tracking-wider mb-3">
-                The #1 Threat to Your Rating
+                Direct Owner Line
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-[#404040] mb-3">
-                2. The Vocal Minority
+                2. Immediate Customer Support
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-medium mb-4">
-                If an unhappy client experiences a minor misunderstanding, frustration causes them to immediately post a <strong>permanent public 1-star review</strong>.
+                When a client has a question or issue, giving them a direct private channel to management enables fast resolution and protects long-term client trust.
               </p>
 
               {/* Skimmable Bullet Points for Mobile */}
               <div className="space-y-2 text-xs sm:text-sm font-semibold text-gray-800 bg-amber-50/60 p-4 rounded-xl border border-amber-200/60">
                 <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">🛡️</span>
-                  <span><strong>Private Feedback Gate:</strong> Dissatisfied clients submit feedback directly to you privately.</span>
+                  <span className="text-amber-700 font-bold">💬</span>
+                  <span><strong>Direct Private Channel:</strong> Clients can send private feedback directly to your team.</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">🛡️</span>
-                  <span><strong>Owner Alert:</strong> Instant email alert sent to you or your service manager.</span>
+                  <span className="text-amber-700 font-bold">⚡</span>
+                  <span><strong>Owner Alert:</strong> Instant notification delivered straight to your inbox.</span>
                 </div>
                 <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">🛡️</span>
-                  <span><strong>Result:</strong> Issue resolved privately before any public damage to Google Maps.</span>
+                  <span className="text-amber-700 font-bold">🤝</span>
+                  <span><strong>Result:</strong> Fast problem resolution and stronger customer retention.</span>
                 </div>
               </div>
             </div>
 
             <div className="mt-6 pt-4 border-t border-amber-100 text-xs font-extrabold text-amber-900 uppercase tracking-wider flex items-center gap-2">
               <Mail className="w-4 h-4 text-amber-700" />
-              <span>Private Complaint Interceptor Shield</span>
+              <span>Direct Customer Communication Channel</span>
             </div>
           </div>
 
@@ -109,11 +109,11 @@ export const ProblemSection: React.FC = () => {
             <span>The Silent Majority leaves money on the table.</span>
           </div>
           <p className="text-sm sm:text-base text-gray-800 font-medium leading-relaxed">
-            Without automated review follow-ups, your business remains a "well-kept secret" while inferior competitors rank higher on Google Maps and search results. Our system turns your satisfied clients into a steady stream of public 5-star reviews, while intercepting negative complaints privately before they ever hit the web.
+            Without automated review follow-ups, your business remains a "well-kept secret" while inferior competitors rank higher on Google Maps. Our system turns your satisfied clients into a steady stream of public 5-star Google reviews while providing a direct private feedback line for customer support.
           </p>
           <div className="pt-2 flex items-center justify-center gap-2 text-xs font-black text-emerald-800">
             <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>100% Compliant with ACCC & Google Business Profile Standards</span>
+            <span>Built to Comply with ACCC Guidelines & Google Business Profile Review Policies</span>
           </div>
         </div>
 

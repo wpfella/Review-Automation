@@ -108,7 +108,7 @@ export const Footer: React.FC = () => {
               <span>Compliance & Legal</span>
             </h4>
             <p className="text-xs text-gray-500 leading-relaxed font-medium">
-              Fully compliant with ACCC guidelines regarding online customer reviews. 100% compliant with Google Business Profile terms of service. Zero mechanical review gating.
+              Designed to comply with ACCC guidelines regarding online customer reviews and Google Business Profile review policies. Zero mechanical review gating.
             </p>
             <div className="pt-2 text-xs text-gray-600 font-bold flex flex-wrap items-center gap-x-3 gap-y-1.5">
               <a href="/privacy-policy" className="hover:text-black hover:underline py-1">Privacy Policy</a>

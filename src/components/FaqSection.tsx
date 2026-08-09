@@ -12,8 +12,8 @@ export const FaqSection: React.FC = () => {
       answer: 'Absolutely not. The system runs invisibly in the background. You and your team continue completing jobs and marking invoices paid in Xero, ServiceM8, MYOB, HubSpot, Jobber, Tradify, or your existing software as usual.',
     },
     {
-      question: 'Is this safe and 100% compliant with Google and ACCC?',
-      answer: '100% yes. We strictly adhere to ACCC guidelines and Google Business Profile Terms of Service. We do not use mechanical review gating or forced filtering. Every client receives the exact same opportunity to leave public feedback.',
+      question: 'Is this compliant with Google Business Profile policies and ACCC guidelines?',
+      answer: 'Yes. We strictly adhere to ACCC guidelines and Google Business Profile review policies. We do not use mechanical review gating, sentiment filtering, or selective branching. Every client receives the exact same direct opportunity to leave public feedback, along with a direct private communication option.',
     },
     {
       question: 'Am I locked into a contract?',
@@ -24,8 +24,8 @@ export const FaqSection: React.FC = () => {
       answer: 'In the 15-minute free setup call, we collect all your details and map out the automation with you. Once you sign up for the agreed package, we configure and set up your workflow within 3–5 working days in most cases for thorough testing. Once tested, it goes live almost immediately.',
     },
     {
-      question: 'What happens when a customer sends a private complaint?',
-      answer: 'The message is routed directly to your email or preferred notification channel (such as SMS). This gives you or your service manager the immediate opportunity to fix the misunderstanding privately before it ever touches Google.',
+      question: 'How does private customer feedback work alongside public review requests?',
+      answer: 'Every customer receives the direct Google review link, alongside an option to send private feedback directly to your team. If a customer chooses to share private comments, it is delivered straight to your inbox so you can address any issues immediately.',
     },
     {
       question: 'Can review requests be sent via Email or SMS?',

@@ -35,10 +35,10 @@ export default function App() {
 
   useSeo({
     title: 'Review Automation Australia | 5-Star Google Review Engine for Local Businesses',
-    description: 'Turn happy Australian clients into public 5-star Google reviews on autopilot while routing negative feedback privately to your inbox. Fully managed review infrastructure for plumbers, electricians, builders, clinics, and professional services.',
+    description: 'Turn Australian clients into public 5-star Google reviews on autopilot with automated SMS and email review requests. Built to comply with Google Business Profile review policies and ACCC guidelines.',
     canonicalUrl: 'https://reviewautomation.com.au/',
     ogTitle: 'Review Automation Australia | 5-Star Google Review Engine',
-    ogDescription: 'Build a 5-star Google reputation on autopilot. Intercept negative complaints privately before they reach Google while sending happy clients straight to public reviews.',
+    ogDescription: 'Build a 5-star Google reputation on autopilot. Automated review requests sent directly via Australian mobile SMS, with direct feedback options for every customer.',
     ogImage: 'https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-logo-light-bg.png',
     noindex: false,
   });

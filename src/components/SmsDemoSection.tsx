@@ -241,13 +241,13 @@ export const SmsDemoSection: React.FC = () => {
 
             <div className="bg-[#1a1a1a] text-white p-5 rounded-2xl border border-gray-800 shadow-md">
               <span className="text-xs font-black uppercase tracking-wider text-emerald-400 bg-emerald-950 px-2.5 py-1 rounded-md mb-2 inline-block border border-emerald-800">
-                Guaranteed Compliance
+                Policy Compliant
               </span>
               <h3 className="text-base sm:text-lg font-extrabold text-white mb-1">
-                Zero Risk of Suspension
+                Zero Review Gating
               </h3>
               <p className="text-xs sm:text-sm text-gray-300 leading-relaxed">
-                Because every client receives the exact same SMS message containing the Google link, your profile remains 100% compliant with Google Business Profile TOS and ACCC guidelines.
+                Because every client receives the exact same message with the direct Google review link, your profile adheres to Google Business Profile review policies and ACCC guidelines.
               </p>
             </div>
           </div>

@@ -8,7 +8,7 @@ export const PrivacyPolicy: React.FC = () => {
     description: 'Learn how Review Automation protects Australian business data, CRM integrations, and client privacy in accordance with Australian privacy laws.',
     ogTitle: 'Privacy Policy & Data Protection | Review Automation Australia',
     ogDescription: 'Read how Review Automation protects Australian small business data, Xero & ServiceM8 integrations, and client phone numbers under Australian Privacy Principles.',
-    noindex: true,
+    noindex: false,
   });
 
   return (

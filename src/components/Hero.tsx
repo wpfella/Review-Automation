@@ -46,12 +46,12 @@ export const Hero: React.FC = () => {
 
         {/* H1 Headline */}
         <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#404040] leading-tight mb-6" style={{ letterSpacing: '-0.02em' }}>
-          Build a 5-Star Reputation and Intercept Complaints—<BrushHighlight variant="swipe" color="#ffd700">On Autopilot.</BrushHighlight>
+          Build a 5-Star Google Reputation—<BrushHighlight variant="swipe" color="#ffd700">On Autopilot.</BrushHighlight>
         </h1>
 
         {/* Subheadline */}
         <p className="text-base sm:text-xl text-gray-700 font-medium max-w-3xl mx-auto leading-relaxed mb-8">
-          The fully managed, 100% hands-off feedback system. Turn thrilled clients into public 5-star Google reviews, and route unhappy clients directly to your business before they go online.
+          The fully managed, 100% hands-off review infrastructure. Automatically invite satisfied clients to leave 5-star Google reviews while giving every client a direct line to private support.
         </p>
 
         {/* CTA Area */}

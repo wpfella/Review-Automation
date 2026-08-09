@@ -8,7 +8,7 @@ export const TermsOfService: React.FC = () => {
     description: 'Review Automation Terms of Service. Clear week-to-week pricing plans, 7 days cancellation notice, flat-rate volume controls, and client agreement.',
     ogTitle: 'Terms of Service & Week-to-Week Agreement | Review Automation Australia',
     ogDescription: 'Transparent week-to-week service terms, no lock-in contracts, 7 days written cancellation notice, and flat-rate pricing controls.',
-    noindex: true,
+    noindex: false,
   });
 
   return (
@@ -104,7 +104,7 @@ export const TermsOfService: React.FC = () => {
             </p>
             <ul className="list-disc pl-5 text-sm leading-relaxed text-gray-700 space-y-2 font-medium">
               <li>
-                <strong>Reputation Protection:</strong> While our Private Complaint Interceptor is designed to capture negative feedback internally, we cannot guarantee that unhappy customers will not bypass the system and leave negative public reviews.
+                <strong>Direct Client Channels:</strong> While our platform provides direct private communication options for customer support alongside public review requests, we cannot control customer preferences or prevent public reviews.
               </li>
               <li>
                 <strong>No Liability for Reviews:</strong> Review Automation shall not be held liable for any negative reviews, loss of revenue, or damages to reputation resulting from genuine customer feedback posted to Google or any other public platform.
