@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you
+Disallow: /thank-you/
+Disallow: /privacy-policy
+Disallow: /privacy-policy/
+Disallow: /terms
+Disallow: /terms/
+Disallow: /accc-compliance
+Disallow: /accc-compliance/
+
+Sitemap: https://reviewautomation.com.au/sitemap.xml

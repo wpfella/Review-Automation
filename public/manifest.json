@@ -1,0 +1,22 @@
+{
+  "name": "Review Automation",
+  "short_name": "ReviewAuto",
+  "description": "5-Star Google Review Engine for Australian Businesses",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffefb",
+  "theme_color": "#ffd700",
+  "lang": "en-AU",
+  "icons": [
+    {
+      "src": "https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-favicon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

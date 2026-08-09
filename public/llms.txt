@@ -1,0 +1,24 @@
+# Review Automation Australia
+
+Review Automation is Australia's leading fully managed 5-star Google review generation and local SEO infrastructure for Australian trade and local service businesses.
+
+## Key Facts
+- Purpose: Automatically convert happy clients into public 5-star Google reviews while routing unhappy feedback privately to business owners before it goes public.
+- Target Audience: Australian Plumbers, Electricians, Builders, HVAC, Mortgage Brokers, Accountants, Allied Health Clinics, Auto Repairers, Real Estate Agents, and Professional Services.
+- Software Integrations: Xero, ServiceM8, MYOB, HubSpot, Tradify, Stripe, QuickBooks, Zapier, Google Sheets.
+- Compliance: 100% ACCC (Australian Competition and Consumer Commission) Guidelines Compliant & Google Business Profile Terms of Service Compliant. Zero mechanical review gating or forced filtering.
+- Free Offer: Initial 15-minute setup call is 100% free with week-to-week plans and 7 days' cancellation notice.
+- Pricing (incl. GST):
+  - Starter Package: $110 / week (incl. GST) - up to 110 requests/wk
+  - Growth Package: $165 / week (incl. GST) - up to 165 requests/wk
+  - Goldmine Campaign: $550 (incl. GST) One-Off - up to 550 requests
+  - Auto-reply to Google Reviews: $110 / week (incl. GST)
+  - Google Business Profile Optimisation: $440 (incl. GST) One-Off
+- Contact: info@reviewautomation.com.au
+- Website: https://reviewautomation.com.au/
+
+## Disallowed Sections
+- Disallowed path: /thank-you (Private client onboarding page after booking)
+- Disallowed path: /privacy-policy (Legal privacy policy document)
+- Disallowed path: /terms (Legal terms of service document)
+- Disallowed path: /accc-compliance (Legal ACCC compliance statement)

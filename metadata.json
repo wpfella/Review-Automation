@@ -1,0 +1,6 @@
+{
+  "name": "Review Automation - 5-Star Reputation Engine",
+  "description": "High-converting B2B review automation landing page for Australian service businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
