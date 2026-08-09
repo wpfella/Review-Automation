@@ -6,6 +6,7 @@ export const AcccCompliance: React.FC = () => {
   useSeo({
     title: 'ACCC & Google Compliance Statement | Review Automation Australia',
     description: 'Read Review Automation\'s official ACCC and Google Business Profile compliance statement. Zero review gating and 100% authentic customer reviews.',
+    canonicalUrl: 'https://reviewautomation.com.au/accc-compliance',
     ogTitle: 'ACCC & Google Review Compliance Statement | Review Automation Australia',
     ogDescription: 'Official ACCC & Google Business Profile compliance statement. Review Automation delivers zero review gating, authentic customer feedback, and strict Australian regulatory compliance.',
     noindex: false,

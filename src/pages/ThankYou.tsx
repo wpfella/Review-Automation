@@ -100,7 +100,7 @@ export const ThankYou: React.FC = () => {
             <img
               src="https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-logo-light-bg.png"
               alt="Review Automation Australia"
-              className="h-9 sm:h-11 w-auto object-contain"
+              className="h-11 sm:h-13 w-auto object-contain"
             />
           </a>
 

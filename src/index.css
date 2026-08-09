@@ -11,8 +11,8 @@
 /* Custom Gold CTA Glow Effects */
 .cta-gold-btn {
   background-color: #ffd700;
-  color: #1a1a1a;
-  font-weight: 700;
+  color: #404040;
+  font-weight: 800;
   transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 

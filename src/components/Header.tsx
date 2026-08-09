@@ -24,7 +24,7 @@ export const Header: React.FC = () => {
           <img
             src="https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-logo-light-bg.png"
             alt="Review Automation Logo"
-            className="h-9 sm:h-11 md:h-12 w-auto object-contain mx-auto"
+            className="h-11 sm:h-13 md:h-14 w-auto object-contain mx-auto"
           />
         </a>
       </div>

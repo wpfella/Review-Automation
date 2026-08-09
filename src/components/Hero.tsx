@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { Calendar, CheckCircle2, ShieldCheck, ArrowRight, Check, Mail, MessageSquare } from 'lucide-react';
+import { Calendar, ArrowRight } from 'lucide-react';
 import { trackEvent } from '../lib/analytics';
 import { BrushHighlight } from './BrushHighlight';
 
@@ -68,28 +68,10 @@ export const Hero: React.FC = () => {
           </button>
 
           {/* Micro-copy */}
-          <p className="text-xs sm:text-sm text-gray-700 font-extrabold max-w-md text-center leading-snug tracking-wide">
+          <p className="text-sm sm:text-base text-[#404040] font-black max-w-lg text-center leading-snug tracking-wide">
             ACCC & Google Compliant | No Lock-Ins | Cancel Anytime
           </p>
         </div>
-
-        {/* Quick Trust Badges */}
-        <div className="mt-8 pt-6 border-t border-gray-200/60 flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-sm font-bold text-[#404040]">
-          <div className="flex items-center gap-2 text-emerald-800 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-200">
-            <ShieldCheck className="w-4 h-4 text-emerald-600" />
-            <span>100% ACCC & Google Compliant</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            <span>Integrates with Xero, ServiceM8 & MYOB</span>
-          </div>
-          <div className="flex items-center gap-2">
-            <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            <span>Choice of SMS & Email Channels</span>
-          </div>
-        </div>
-
-
 
       </div>
     </section>

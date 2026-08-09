@@ -4,8 +4,9 @@ import { useSeo } from '../lib/useSeo';
 
 export const TermsOfService: React.FC = () => {
   useSeo({
-    title: 'Terms of Service | Review Automation Australia',
+    title: 'Terms of Service & Agreement | Review Automation Australia',
     description: 'Review Automation Terms of Service. Clear week-to-week pricing plans, 7 days cancellation notice, flat-rate volume controls, and client agreement.',
+    canonicalUrl: 'https://reviewautomation.com.au/terms',
     ogTitle: 'Terms of Service & Week-to-Week Agreement | Review Automation Australia',
     ogDescription: 'Transparent week-to-week service terms, no lock-in contracts, 7 days written cancellation notice, and flat-rate pricing controls.',
     noindex: false,

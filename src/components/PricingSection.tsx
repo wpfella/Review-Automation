@@ -44,9 +44,17 @@ export const PricingSection: React.FC = () => {
           >
             <div>
               <div className="flex items-center justify-center mb-5">
-                <div className="w-full text-center py-3 px-4 rounded-xl bg-[#ffd700] text-[#1a1a1a] text-base sm:text-lg font-black uppercase tracking-wider border border-amber-400 shadow-xs">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedPlan('starter');
+                    scrollToBooking('Starter Package');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
                   Starter Package
-                </div>
+                </button>
               </div>
 
               <div className="mb-6">
@@ -90,10 +98,10 @@ export const PricingSection: React.FC = () => {
             <button
               onClick={() => scrollToBooking('Starter Package')}
               aria-label="Select Starter Package ($110 AUD per week) and book setup call"
-              className="w-full py-3.5 px-4 rounded-xl border border-gray-300 hover:border-gray-400 bg-gray-50 hover:bg-gray-100 text-[#404040] font-extrabold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer min-h-[48px]"
+              className="cta-gold-btn w-full py-3.5 px-4 rounded-xl text-[#404040] font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[48px]"
             >
               <span>Select Starter Package</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 text-[#404040]" />
             </button>
           </div>
 
@@ -106,9 +114,17 @@ export const PricingSection: React.FC = () => {
           >
             <div>
               <div className="flex items-center justify-center mb-5">
-                <div className="w-full text-center py-3 px-4 rounded-xl bg-[#ffd700] text-[#1a1a1a] text-base sm:text-lg font-black uppercase tracking-wider border border-amber-400 shadow-xs">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedPlan('growth');
+                    scrollToBooking('Growth Package');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
                   Growth Package
-                </div>
+                </button>
               </div>
 
               <div className="mb-6">
@@ -152,10 +168,10 @@ export const PricingSection: React.FC = () => {
             <button
               onClick={() => scrollToBooking('Growth Package')}
               aria-label="Select Growth Package ($165 AUD per week) and book setup call"
-              className="cta-gold-btn w-full py-4 px-4 rounded-xl font-extrabold text-sm flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[50px]"
+              className="cta-gold-btn w-full py-4 px-4 rounded-xl text-[#404040] font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[50px]"
             >
               <span>Select Growth Package</span>
-              <ArrowRight className="w-4 h-4 text-[#1a1a1a]" />
+              <ArrowRight className="w-4 h-4 text-[#404040]" />
             </button>
           </div>
 
@@ -168,9 +184,17 @@ export const PricingSection: React.FC = () => {
           >
             <div>
               <div className="flex items-center justify-center mb-5">
-                <div className="w-full text-center py-3 px-4 rounded-xl bg-[#ffd700] text-[#1a1a1a] text-base sm:text-lg font-black uppercase tracking-wider border border-amber-400 shadow-xs">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setSelectedPlan('goldmine');
+                    scrollToBooking('Goldmine Campaign');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
                   Goldmine Campaign
-                </div>
+                </button>
               </div>
 
               <div className="mb-6">
@@ -210,10 +234,10 @@ export const PricingSection: React.FC = () => {
             <button
               onClick={() => scrollToBooking('Goldmine Campaign')}
               aria-label="Launch Goldmine Database Reactivation Campaign ($550 AUD one-off)"
-              className="w-full py-3.5 px-4 rounded-xl border border-gray-300 hover:border-gray-400 bg-gray-50 hover:bg-gray-100 text-[#404040] font-extrabold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer min-h-[48px]"
+              className="cta-gold-btn w-full py-3.5 px-4 rounded-xl text-[#404040] font-black text-sm uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[48px]"
             >
               <span>Launch Goldmine Campaign</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 text-[#404040]" />
             </button>
           </div>
 
@@ -226,9 +250,16 @@ export const PricingSection: React.FC = () => {
           <div className="bg-amber-50/60 rounded-2xl p-6 border border-amber-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-center mb-5">
-                <div className="w-full text-center py-3 px-4 rounded-xl bg-[#ffd700] text-[#1a1a1a] text-base sm:text-lg font-black uppercase tracking-wider border border-amber-400 shadow-xs">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    scrollToBooking('Auto-reply to Google Reviews');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
                   Auto-reply to Google Reviews
-                </div>
+                </button>
               </div>
 
               <div className="flex items-start gap-4">
@@ -253,10 +284,10 @@ export const PricingSection: React.FC = () => {
             <button
               onClick={() => scrollToBooking('Auto-reply to Google Reviews')}
               aria-label="Add Auto-Reply to Google Reviews Package ($110 AUD per week)"
-              className="mt-4 w-full py-2.5 px-4 rounded-xl border border-amber-400 bg-white hover:bg-amber-100/50 text-[#404040] font-extrabold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer min-h-[40px]"
+              className="cta-gold-btn mt-4 w-full py-3 px-4 rounded-xl text-[#404040] font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[44px]"
             >
               <span>Add Auto-Reply Package</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#404040]" />
             </button>
           </div>
 
@@ -264,9 +295,16 @@ export const PricingSection: React.FC = () => {
           <div className="bg-emerald-50/60 rounded-2xl p-6 border border-emerald-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-center mb-5">
-                <div className="w-full text-center py-3 px-4 rounded-xl bg-[#ffd700] text-[#1a1a1a] text-base sm:text-lg font-black uppercase tracking-wider border border-amber-400 shadow-xs">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    scrollToBooking('GBP Optimisation');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
                   Google Business Profile Optimisation
-                </div>
+                </button>
               </div>
 
               <div className="flex items-start gap-4">
@@ -291,10 +329,10 @@ export const PricingSection: React.FC = () => {
             <button
               onClick={() => scrollToBooking('GBP Optimisation')}
               aria-label="Add Google Business Profile Optimisation Package ($440 AUD one-off)"
-              className="mt-4 w-full py-2.5 px-4 rounded-xl border border-emerald-400 bg-white hover:bg-emerald-100/50 text-[#404040] font-extrabold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer min-h-[40px]"
+              className="cta-gold-btn mt-4 w-full py-3 px-4 rounded-xl text-[#404040] font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[44px]"
             >
               <span>Add GBP Optimisation</span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-3.5 h-3.5 text-[#404040]" />
             </button>
           </div>
 

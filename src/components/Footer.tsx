@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
               <img
                 src="https://storage.googleapis.com/crown_money/Personal/Review%20Automation/Logos%20%26%20Favicons/review-automation-logo-light-bg.png"
                 alt="Review Automation"
-                className="h-9 sm:h-10 w-auto object-contain"
+                className="h-11 sm:h-12 w-auto object-contain"
                 onError={(e) => {
                   const target = e.target as HTMLImageElement;
                   target.style.display = 'none';

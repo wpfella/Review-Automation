@@ -62,6 +62,10 @@ export function useSeo({
 
     if (noindex) {
       setMetaTag('meta[name="robots"]', 'name', 'robots', 'noindex, nofollow');
+      if (title.includes('404')) {
+        setMetaTag('meta[name="prerender-status-code"]', 'name', 'prerender-status-code', '404');
+        setMetaTag('meta[name="status"]', 'name', 'status', '404');
+      }
     } else {
       setMetaTag('meta[name="robots"]', 'name', 'robots', 'index, follow');
     }
