@@ -9,4 +9,36 @@ Disallow: /terms/
 Disallow: /accc-compliance
 Disallow: /accc-compliance/
 
+# Explicitly Allow AI & LLM Crawlers (Generative Engine Optimisation / GEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://reviewautomation.com.au/sitemap.xml
+
