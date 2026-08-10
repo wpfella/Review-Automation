@@ -70,7 +70,11 @@ export const PricingSection: React.FC = () => {
               <div className="space-y-3 mb-8 pt-6 border-t border-gray-100 text-sm text-gray-700 font-medium">
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>Up to <strong>110 review requests per week</strong> (via SMS or Email)</span>
+                  <span>Up to 110 review requests per week (via SMS)</span>
+                </div>
+                <div className="flex items-start gap-2.5">
+                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span>Unlimited email requests</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -140,7 +144,11 @@ export const PricingSection: React.FC = () => {
               <div className="space-y-3 mb-8 pt-6 border-t border-amber-100 text-sm text-gray-800 font-medium">
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span className="font-extrabold text-gray-900">Up to <strong>165 review requests per week</strong> (via SMS or Email)</span>
+                  <span>Up to 165 review requests per week (via SMS)</span>
+                </div>
+                <div className="flex items-start gap-2.5">
+                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span>Unlimited email requests</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -210,7 +218,11 @@ export const PricingSection: React.FC = () => {
               <div className="space-y-3 mb-8 pt-6 border-t border-gray-100 text-sm text-gray-700 font-medium">
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>Send up to <strong>550 review requests</strong> (via SMS or Email)</span>
+                  <span>Send up to 550 review requests (via SMS)</span>
+                </div>
+                <div className="flex items-start gap-2.5">
+                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span>Unlimited email requests</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />

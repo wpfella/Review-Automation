@@ -22,7 +22,7 @@ export const IndustryRoiSection: React.FC = () => {
   };
 
   return (
-    <section id="benefit-roi" className="py-16 sm:py-24 bg-[#fffefb] relative overflow-hidden">
+    <section id="roi-calculator" className="py-16 sm:py-24 bg-[#fffefb] relative overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}

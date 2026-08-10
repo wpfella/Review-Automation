@@ -72,10 +72,10 @@ export const Footer: React.FC = () => {
               <li>
                 <button
                   onClick={() => scrollToSection('roi-calculator', 'ROI Calculator')}
-                  aria-label="Navigate to Industry ROI Calculator section"
+                  aria-label="Navigate to ROI Calculator section"
                   className="hover:text-black transition-colors cursor-pointer py-1 min-h-[32px] flex items-center text-left"
                 >
-                  Industry ROI Calculator
+                  ROI Calculator
                 </button>
               </li>
               <li>

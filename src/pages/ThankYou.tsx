@@ -289,13 +289,12 @@ export const ThankYou: React.FC = () => {
 
                 <div>
                   <label htmlFor="ob-gbp-link" className="block text-xs font-extrabold text-gray-700 mb-1 flex items-center justify-between">
-                    <span>Google Business Profile Link (Google Maps Share Link) *</span>
-                    <span className="text-[11px] text-amber-800 font-semibold">Required for review routing</span>
+                    <span>Google Business Profile Link (Google Maps Share Link)</span>
+                    <span className="text-[11px] text-gray-500 font-semibold">(Optional)</span>
                   </label>
                   <input
                     id="ob-gbp-link"
                     type="text"
-                    required
                     placeholder="e.g. https://maps.app.goo.gl/xyz or g.page/yourbusiness"
                     value={gbpLink}
                     onChange={(e) => setGbpLink(e.target.value)}
@@ -303,7 +302,7 @@ export const ThankYou: React.FC = () => {
                     className="w-full px-4 py-2.5 border border-gray-300 rounded-xl text-sm text-[#404040] focus:ring-2 focus:ring-amber-400 focus:outline-none"
                   />
                   <p className="text-[11px] text-gray-500 font-medium mt-1">
-                    💡 <strong>Quick tip:</strong> Open Google Maps, search your business, click 'Share', and paste that link here.
+                    💡 <strong>Quick tip:</strong> Open Google Maps, search your business, click 'Share', and paste that link here. (You can also provide this later during your setup call).
                   </p>
                 </div>
               </div>
