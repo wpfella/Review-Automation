@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 interface SeoProps {
   title: string;
   description: string;
+  keywords?: string;
   canonicalUrl?: string;
   ogTitle?: string;
   ogDescription?: string;
@@ -13,6 +14,7 @@ interface SeoProps {
 export function useSeo({
   title,
   description,
+  keywords = 'Google Reviews, Reviews Automation, Review Automation, Smart Reviews, Automate Reviews, Automate Google Reviews, Google Review Software, Smart Review System, Automated Review Requests, Google Business Profile Ranking, Local SEO Australia, Google Review Management, 5 Star Reviews',
   canonicalUrl = window.location.href,
   ogTitle,
   ogDescription,
@@ -48,6 +50,7 @@ export function useSeo({
 
     // Set meta tags
     setMetaTag('meta[name="description"]', 'name', 'description', description);
+    setMetaTag('meta[name="keywords"]', 'name', 'keywords', keywords);
     setMetaTag('meta[property="og:title"]', 'property', 'og:title', ogTitle || title);
     setMetaTag('meta[property="og:description"]', 'property', 'og:description', ogDescription || description);
     setMetaTag('meta[property="og:image"]', 'property', 'og:image', ogImage);
