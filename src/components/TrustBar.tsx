@@ -66,16 +66,9 @@ export const TrustBar: React.FC = () => {
   return (
     <section className="bg-[#fffdf8] py-8 sm:py-10 border-y border-amber-200/60 overflow-hidden relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5 text-center">
-        
-        {/* Highlight Badge */}
-        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100/90 border border-amber-300 text-amber-950 text-xs sm:text-sm font-extrabold uppercase tracking-widest mb-2.5">
-          <Cpu className="w-4 h-4 text-amber-700" />
-          <span>9,000+ Software Integrations Supported</span>
-        </div>
-
         {/* Headline */}
         <h3 className="text-base sm:text-lg md:text-xl font-extrabold text-[#404040]">
-          Integrates seamlessly with the tools Australian businesses use every day:
+          Integrates seamlessly with 9,000+ tools Australian businesses use every day:
         </h3>
       </div>
 

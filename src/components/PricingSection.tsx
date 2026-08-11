@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Check, Zap, ArrowRight, Bot, Search } from 'lucide-react';
+import { Check, Zap, ArrowRight, Bot, Search, Share2 } from 'lucide-react';
 import { trackEvent } from '../lib/analytics';
 import { BrushHighlight } from './BrushHighlight';
 
@@ -74,7 +74,7 @@ export const PricingSection: React.FC = () => {
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>Unlimited email requests</span>
+                  <span>Up to 1,100 email requests per week</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -148,7 +148,7 @@ export const PricingSection: React.FC = () => {
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>Unlimited email requests</span>
+                  <span>Up to 1,650 email requests per week</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -222,7 +222,7 @@ export const PricingSection: React.FC = () => {
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>Unlimited email requests</span>
+                  <span>Up to 5,500 email requests</span>
                 </div>
                 <div className="flex items-start gap-2.5">
                   <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -255,8 +255,8 @@ export const PricingSection: React.FC = () => {
 
         </div>
 
-        {/* Specialized Additional Packages Row (Auto-reply & GBP Optimisation) */}
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+        {/* Specialized Additional Packages Row (Auto-reply, Social Auto-Posting & GBP Optimisation) */}
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           
           {/* Package 4: Auto-reply to Google Reviews */}
           <div className="bg-amber-50/60 rounded-2xl p-6 border border-amber-300 flex flex-col justify-between">
@@ -268,13 +268,13 @@ export const PricingSection: React.FC = () => {
                     e.stopPropagation();
                     scrollToBooking('Auto-reply to Google Reviews');
                   }}
-                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-sm sm:text-base font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
                 >
                   Auto-reply to Google Reviews
                 </button>
               </div>
 
-              <div className="flex items-start gap-4">
+              <div className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center shrink-0 font-black">
                   <Bot className="w-5 h-5 text-amber-700" />
                 </div>
@@ -303,7 +303,52 @@ export const PricingSection: React.FC = () => {
             </button>
           </div>
 
-          {/* Package 5: Google Business Profile Optimisation */}
+          {/* Package 5: Auto-posting Reviews on Social Media */}
+          <div className="bg-sky-50/60 rounded-2xl p-6 border border-sky-300 flex flex-col justify-between">
+            <div>
+              <div className="flex items-center justify-center mb-5">
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    scrollToBooking('Auto-posting Reviews on Social Media');
+                  }}
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-sm sm:text-base font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                >
+                  Auto-posting Reviews on Social Media
+                </button>
+              </div>
+
+              <div className="flex items-start gap-3">
+                <div className="w-10 h-10 rounded-xl bg-sky-100 text-sky-900 flex items-center justify-center shrink-0 font-black">
+                  <Share2 className="w-5 h-5 text-sky-700" />
+                </div>
+                <div>
+                  <span className="text-[10px] font-black uppercase tracking-wider text-sky-900 bg-sky-200/80 px-2.5 py-0.5 rounded-md inline-block mb-1">
+                    Add-on / Standalone
+                  </span>
+                  <p className="text-xs text-gray-700 font-medium mt-1 leading-relaxed">
+                    Automatically convert new 5-star Google reviews into branded social graphics and auto-post on Facebook & Instagram to win more clients.
+                  </p>
+                  <div className="mt-3 flex items-baseline gap-1">
+                    <span className="text-2xl font-black text-[#404040]">$110</span>
+                    <span className="text-xs font-bold text-gray-600">/ week (incl. GST)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              onClick={() => scrollToBooking('Auto-posting Reviews on Social Media')}
+              aria-label="Add Auto-Posting Reviews on Social Media Package ($110 AUD per week)"
+              className="cta-gold-btn mt-4 w-full py-3 px-4 rounded-xl text-[#404040] font-black text-xs uppercase tracking-wider flex items-center justify-center gap-2 cursor-pointer shadow-md min-h-[44px]"
+            >
+              <span>Add Social Auto-Post</span>
+              <ArrowRight className="w-3.5 h-3.5 text-[#404040]" />
+            </button>
+          </div>
+
+          {/* Package 6: Google Business Profile Optimisation */}
           <div className="bg-emerald-50/60 rounded-2xl p-6 border border-emerald-300 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-center mb-5">
@@ -313,13 +358,13 @@ export const PricingSection: React.FC = () => {
                     e.stopPropagation();
                     scrollToBooking('GBP Optimisation');
                   }}
-                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-base sm:text-lg font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
+                  className="w-full text-center py-3 px-4 rounded-xl bg-[#404040] hover:bg-gray-800 text-[#ffd700] text-sm sm:text-base font-black uppercase tracking-wider border border-gray-700 shadow-xs cursor-pointer transition-colors"
                 >
                   Google Business Profile Optimisation
                 </button>
               </div>
 
-              <div className="flex items-start gap-4">
+              <div className="flex items-start gap-3">
                 <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-900 flex items-center justify-center shrink-0 font-black">
                   <Search className="w-5 h-5 text-emerald-700" />
                 </div>

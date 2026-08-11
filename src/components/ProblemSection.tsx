@@ -21,8 +21,8 @@ export const ProblemSection: React.FC = () => {
         {/* 2 Clean Columns / Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
           
-          {/* Card 1: The Silent Majority (Happy Clients -> 5-Star Reviews) */}
-          <div className="bg-white rounded-2xl p-8 border-2 border-emerald-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+          {/* Card 1: Happy Clients Forget To Review */}
+          <div className="bg-white rounded-2xl p-6 sm:p-8 border-2 border-emerald-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-emerald-50 rounded-bl-full -mr-8 -mt-8 pointer-events-none group-hover:bg-emerald-100/60 transition-colors" />
             <div>
               <div className="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-900 flex items-center justify-center mb-5 font-bold shadow-xs">
@@ -32,37 +32,37 @@ export const ProblemSection: React.FC = () => {
                 95% of satisfied customers
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-[#404040] mb-3">
-                1. The Silent Majority
+                1. Happy Clients Forget To Review
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-medium mb-4">
-                Thrilled clients pay their invoice and move on. They genuinely want to leave a 5-star review, but without an automated nudge, <strong>95% simply forget</strong>.
+                Thrilled customers pay their invoice and move on. They genuinely want to leave a 5-star review, but without a quick SMS nudge, <strong>95% simply forget</strong>.
               </p>
 
               {/* Skimmable Bullet Points for Mobile */}
-              <div className="space-y-2 text-xs sm:text-sm font-semibold text-gray-800 bg-emerald-50/60 p-4 rounded-xl border border-emerald-100">
-                <div className="flex items-start gap-2">
-                  <span className="text-emerald-600 font-bold">✓</span>
-                  <span><strong>Autopilot Trigger:</strong> Automated request sent right after job or invoice completion.</span>
+              <div className="space-y-2.5 text-xs sm:text-sm font-semibold text-gray-800 bg-emerald-50/70 p-4 rounded-xl border border-emerald-200/80">
+                <div className="flex items-start gap-2.5">
+                  <span className="text-emerald-600 font-black text-base leading-none">✓</span>
+                  <span><strong>Automated SMS Nudge:</strong> Sent automatically right after job or invoice completion.</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <span className="text-emerald-600 font-bold">✓</span>
-                  <span><strong>1-Click Direct Link:</strong> Sends client directly to your public Google review form.</span>
+                <div className="flex items-start gap-2.5">
+                  <span className="text-emerald-600 font-black text-base leading-none">✓</span>
+                  <span><strong>1-Tap Google Link:</strong> Opens your official Google review form in 1 click.</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <span className="text-emerald-600 font-bold">✓</span>
-                  <span><strong>Result:</strong> Consistent flow of fresh public 5-star Google reviews.</span>
+                <div className="flex items-start gap-2.5">
+                  <span className="text-emerald-600 font-black text-base leading-none">✓</span>
+                  <span><strong>Consistent 5-Stars:</strong> Turns happy customers into public Google stars on total autopilot.</span>
                 </div>
               </div>
             </div>
 
             <div className="mt-6 pt-4 border-t border-emerald-100 text-xs font-extrabold text-emerald-800 uppercase tracking-wider flex items-center gap-2">
               <MessageSquare className="w-4 h-4 text-emerald-600" />
-              <span>Public 5-Star Review Generation Engine</span>
+              <span>Automated 5-Star Google Review Engine</span>
             </div>
           </div>
 
-          {/* Card 2: The Vocal Minority (Direct Support & Resolution) */}
-          <div className="bg-white rounded-2xl p-8 border-2 border-amber-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
+          {/* Card 2: Private Support Line For Customers */}
+          <div className="bg-white rounded-2xl p-6 sm:p-8 border-2 border-amber-200/90 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 relative overflow-hidden flex flex-col justify-between group">
             <div className="absolute top-0 right-0 w-28 h-28 bg-amber-50 rounded-bl-full -mr-8 -mt-8 pointer-events-none group-hover:bg-amber-100/60 transition-colors" />
             <div>
               <div className="w-12 h-12 rounded-xl bg-amber-100 text-amber-900 flex items-center justify-center mb-5 font-bold shadow-xs">
@@ -72,25 +72,25 @@ export const ProblemSection: React.FC = () => {
                 Direct Owner Line
               </div>
               <h3 className="text-xl sm:text-2xl font-black text-[#404040] mb-3">
-                2. Immediate Customer Support
+                2. Private Line For Customer Support
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-medium mb-4">
-                When a client has a question or issue, giving them a direct private channel to management enables fast resolution and protects long-term client trust.
+                When a customer has a question or issue, giving them a direct private line to management ensures quick support and protects long-term client trust.
               </p>
 
               {/* Skimmable Bullet Points for Mobile */}
-              <div className="space-y-2 text-xs sm:text-sm font-semibold text-gray-800 bg-amber-50/60 p-4 rounded-xl border border-amber-200/60">
-                <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">💬</span>
-                  <span><strong>Direct Private Channel:</strong> Clients can send private feedback directly to your team.</span>
+              <div className="space-y-2.5 text-xs sm:text-sm font-semibold text-gray-800 bg-amber-50/70 p-4 rounded-xl border border-amber-200/80">
+                <div className="flex items-start gap-2.5">
+                  <span className="text-amber-700 font-black text-base leading-none">💬</span>
+                  <span><strong>Direct Private Channel:</strong> Customers text management directly with any concern.</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">⚡</span>
-                  <span><strong>Owner Alert:</strong> Instant notification delivered straight to your inbox.</span>
+                <div className="flex items-start gap-2.5">
+                  <span className="text-amber-700 font-black text-base leading-none">⚡</span>
+                  <span><strong>Instant Owner Alert:</strong> Immediate notification delivered straight to your phone & email.</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <span className="text-amber-700 font-bold">🤝</span>
-                  <span><strong>Result:</strong> Fast problem resolution and stronger customer retention.</span>
+                <div className="flex items-start gap-2.5">
+                  <span className="text-amber-700 font-black text-base leading-none">🤝</span>
+                  <span><strong>Fast Resolution:</strong> Resolve concerns privately before anything ever gets posted online.</span>
                 </div>
               </div>
             </div>
@@ -107,10 +107,10 @@ export const ProblemSection: React.FC = () => {
         <div className="bg-amber-50 border border-amber-300 rounded-2xl p-6 text-center max-w-3xl mx-auto space-y-3">
           <div className="flex items-center justify-center gap-2 text-red-700 font-extrabold text-base sm:text-lg">
             <TrendingDown className="w-6 h-6 text-red-600 shrink-0" />
-            <span>The Silent Majority leaves money on the table.</span>
+            <span>Don't Let Happy Customers Forget to Review You!</span>
           </div>
           <p className="text-sm sm:text-base text-gray-800 font-medium leading-relaxed">
-            Without automated review follow-ups, your business remains a "well-kept secret" while inferior competitors rank higher on Google Maps. Our system turns your satisfied clients into a steady stream of public 5-star Google reviews while providing a direct private feedback line for customer support.
+            Without automated review requests, your happy clients forget to leave reviews while competitors collect more Google stars. Review Automation handles the follow-ups for you—getting you more 5-star Google reviews while providing a direct private feedback line for customer support.
           </p>
           <div className="pt-2 flex items-center justify-center gap-2 text-xs font-black text-emerald-800">
             <ShieldCheck className="w-4 h-4 text-emerald-600" />
