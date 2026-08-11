@@ -87,6 +87,14 @@ export const Footer: React.FC = () => {
                   Frequently Asked Questions
                 </button>
               </li>
+              <li>
+                <a
+                  href="/referral-program"
+                  className="hover:text-amber-900 transition-colors py-1 min-h-[32px] flex items-center text-left font-extrabold text-amber-800"
+                >
+                  🎁 Referral Partner Program
+                </a>
+              </li>
               <li className="pt-2">
                 <button
                   type="button"
@@ -116,6 +124,8 @@ export const Footer: React.FC = () => {
               <a href="/terms" className="hover:text-black hover:underline py-1">Terms of Service</a>
               <span>•</span>
               <a href="/accc-compliance" className="hover:text-black hover:underline py-1">ACCC Compliance Statement</a>
+              <span>•</span>
+              <a href="/referral-program" className="hover:text-amber-800 hover:underline py-1 text-amber-900 font-extrabold">Referral Program</a>
             </div>
           </div>
 

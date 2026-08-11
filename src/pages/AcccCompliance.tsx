@@ -5,7 +5,8 @@ import { useSeo } from '../lib/useSeo';
 export const AcccCompliance: React.FC = () => {
   useSeo({
     title: 'ACCC & Google Compliance Statement | Review Automation Australia',
-    description: 'Read Review Automation\'s official ACCC and Google Business Profile compliance statement. Zero review gating and 100% authentic customer reviews.',
+    description: 'Read Review Automation\'s official ACCC and Google Business Profile compliance statement. Zero review gating, 100% authentic customer reviews, and full Google Review Management compliance.',
+    keywords: 'Automate Reviews, Google Review Management, ACCC Review Guidelines, Google Review Policy Australia, Genuine Customer Reviews, Zero Review Gating, Google Business Profile Compliance',
     canonicalUrl: 'https://reviewautomation.com.au/accc-compliance',
     ogTitle: 'ACCC & Google Review Compliance Statement | Review Automation Australia',
     ogDescription: 'Official ACCC & Google Business Profile compliance statement. Review Automation delivers zero review gating, authentic customer feedback, and strict Australian regulatory compliance.',

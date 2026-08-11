@@ -23,6 +23,7 @@ const ThankYou = lazy(() => import('./pages/ThankYou').then(m => ({ default: m.T
 const PrivacyPolicy = lazy(() => import('./pages/PrivacyPolicy').then(m => ({ default: m.PrivacyPolicy })));
 const TermsOfService = lazy(() => import('./pages/TermsOfService').then(m => ({ default: m.TermsOfService })));
 const AcccCompliance = lazy(() => import('./pages/AcccCompliance').then(m => ({ default: m.AcccCompliance })));
+const ReferralProgram = lazy(() => import('./pages/ReferralProgram').then(m => ({ default: m.ReferralProgram })));
 const NotFound = lazy(() => import('./pages/NotFound').then(m => ({ default: m.NotFound })));
 
 const SectionFallback: React.FC = () => (
@@ -96,6 +97,17 @@ export default function App() {
         <ToastContainer />
         <PwaInstallPrompt />
         <AcccCompliance />
+        <Footer />
+      </Suspense>
+    );
+  }
+
+  if (currentPath === '/referral-program' || currentPath === '/referral-program/' || currentPath === '/referral-partner' || currentPath === '/referral-partner/') {
+    return (
+      <Suspense fallback={<SectionFallback />}>
+        <ToastContainer />
+        <PwaInstallPrompt />
+        <ReferralProgram />
         <Footer />
       </Suspense>
     );

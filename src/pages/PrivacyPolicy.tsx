@@ -5,7 +5,8 @@ import { useSeo } from '../lib/useSeo';
 export const PrivacyPolicy: React.FC = () => {
   useSeo({
     title: 'Privacy Policy & Data Handling | Review Automation Australia',
-    description: 'Learn how Review Automation protects Australian business data, CRM integrations, and client privacy in accordance with Australian privacy laws.',
+    description: 'Learn how Review Automation protects Australian business data, CRM integrations, and client privacy in accordance with Australian privacy laws while delivering Google Review Management.',
+    keywords: 'Automate Reviews, Google Review Management, Privacy Policy Australia, Data Security, CRM Integration Privacy, Xero Integration Security, ServiceM8 Data Protection',
     canonicalUrl: 'https://reviewautomation.com.au/privacy-policy',
     ogTitle: 'Privacy Policy & Data Protection | Review Automation Australia',
     ogDescription: 'Read how Review Automation protects Australian small business data, Xero & ServiceM8 integrations, and client phone numbers under Australian Privacy Principles.',
