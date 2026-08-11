@@ -8,6 +8,10 @@ export const FaqSection: React.FC = () => {
 
   const faqs: FaqItem[] = [
     {
+      question: 'Will you charge me a setup fee?',
+      answer: 'No. There is $0 Setup fee. We do not charge setup or onboarding fees on our standard packages, and you are not locked into any long-term contract.',
+    },
+    {
       question: 'Will my team have to learn new software?',
       answer: 'Absolutely not. The system runs invisibly in the background. You and your team continue completing jobs and marking invoices paid in Xero, ServiceM8, MYOB, HubSpot, Jobber, Tradify, or your existing software as usual.',
     },
@@ -30,10 +34,6 @@ export const FaqSection: React.FC = () => {
     {
       question: 'Can review requests be sent via Email or SMS?',
       answer: 'Yes! You can choose whether to send review requests via SMS, Email, or a combination of both based on what works best for your client base.',
-    },
-    {
-      question: 'How does this boost my Google Maps ranking, SEO & AEO?',
-      answer: 'Google Maps and AI Search engines (like ChatGPT, Perplexity, and SearchGPT) prioritise businesses with high review velocity, fresh review frequency, high star ratings, and detailed keyword responses. Generating steady 5-star reviews directly pushes your business to the top of local search results.',
     },
   ];
 

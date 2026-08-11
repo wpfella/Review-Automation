@@ -1,5 +1,6 @@
 import React from 'react';
-import { Cpu } from 'lucide-react';
+import { ArrowRight, CheckCircle2 } from 'lucide-react';
+import { trackEvent } from '../lib/analytics';
 
 export const TrustBar: React.FC = () => {
   const brandLogos = [
@@ -63,17 +64,32 @@ export const TrustBar: React.FC = () => {
   // Double array to ensure seamless infinite sliding loop
   const marqueeList = [...brandLogos, ...brandLogos];
 
+  const scrollToCheckSoftware = () => {
+    trackEvent('CTA_Click', 'trust_bar_check_software', 'Check My Software CTA');
+    const el = document.getElementById('booking');
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
-    <section className="bg-[#fffdf8] py-8 sm:py-10 border-y border-amber-200/60 overflow-hidden relative">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-5 text-center">
+    <section id="integrations" className="bg-[#fffdf8] py-8 sm:py-10 border-y border-amber-200/60 overflow-hidden relative">
+      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 mb-5 text-center">
+        {/* Eyebrow / Badge */}
+        <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-950 text-xs font-extrabold uppercase tracking-widest mb-2 border border-amber-300">
+          <CheckCircle2 className="w-3.5 h-3.5 text-amber-700" />
+          <span>Already using business software?</span>
+        </div>
+
         {/* Headline */}
-        <h3 className="text-base sm:text-lg md:text-xl font-extrabold text-[#404040]">
-          Integrates seamlessly with 9,000+ tools Australian businesses use every day:
+        <h3 className="text-xl sm:text-2xl font-black text-[#404040] mb-2 leading-tight">
+          Already using Xero, ServiceM8, MYOB, HubSpot, Tradify or Jobber?
         </h3>
+        <p className="text-sm sm:text-base text-gray-700 font-medium max-w-2xl mx-auto">
+          You're probably already compatible. We connect your existing workflow to Review Automation without interrupting your daily operations.
+        </p>
       </div>
 
       {/* Infinite Sliding Marquee Track */}
-      <div className="relative w-full overflow-hidden py-4">
+      <div className="relative w-full overflow-hidden py-4 mb-4">
         
         {/* Gradient Fades on Edges for Smooth Visual Transition */}
         <div className="absolute left-0 top-0 bottom-0 w-16 sm:w-28 bg-gradient-to-r from-[#fffdf8] to-transparent z-10 pointer-events-none" />
@@ -108,6 +124,19 @@ export const TrustBar: React.FC = () => {
           ))}
         </div>
       </div>
+
+      {/* CTA Line */}
+      <div className="text-center">
+        <button
+          onClick={scrollToCheckSoftware}
+          aria-label="Check if my software is compatible with Review Automation"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-amber-50 text-gray-900 border-2 border-amber-300 text-xs sm:text-sm font-extrabold cursor-pointer transition-colors shadow-2xs group"
+        >
+          <span>Don't see your software? We'll check compatibility for you</span>
+          <ArrowRight className="w-4 h-4 text-amber-700 group-hover:translate-x-1 transition-transform" />
+        </button>
+      </div>
     </section>
   );
 };
+
