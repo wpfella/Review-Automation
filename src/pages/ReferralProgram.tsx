@@ -69,6 +69,119 @@ export const ReferralProgram: React.FC = () => {
   const monthlyIncome = weeklyIncome * 4.33;
   const yearlyIncome = weeklyIncome * 52;
 
+  // Helper function to extract maximum client device, IP, OS, and environmental telemetry
+  const getEnhancedTelemetry = async () => {
+    let ipInfo = {
+      ipAddress: 'Unknown (AdBlock / Network Proxy)',
+      ipCity: 'N/A',
+      ipRegion: 'N/A',
+      ipCountry: 'N/A',
+      ipIsp: 'N/A',
+    };
+
+    try {
+      const res = await fetch('https://ipapi.co/json/', { signal: AbortSignal.timeout(2500) });
+      if (res.ok) {
+        const data = await res.json();
+        ipInfo = {
+          ipAddress: data.ip || 'Unknown',
+          ipCity: data.city || 'N/A',
+          ipRegion: data.region || 'N/A',
+          ipCountry: data.country_name || data.country || 'N/A',
+          ipIsp: data.org || data.asn || 'N/A',
+        };
+      }
+    } catch {
+      try {
+        const res2 = await fetch('https://api.ipify.org?format=json', { signal: AbortSignal.timeout(2000) });
+        if (res2.ok) {
+          const data2 = await res2.json();
+          ipInfo.ipAddress = data2.ip || 'Unknown';
+        }
+      } catch {
+        // Fallback silently if offline or blocked
+      }
+    }
+
+    const ua = navigator.userAgent || '';
+    
+    // Operating System Detection
+    let os = 'Unknown OS';
+    if (ua.includes('Win')) os = 'Windows';
+    else if (ua.includes('Mac') && !ua.includes('iPhone') && !ua.includes('iPad')) os = 'macOS';
+    else if (ua.includes('iPhone')) os = 'iOS (iPhone)';
+    else if (ua.includes('iPad')) os = 'iOS (iPad)';
+    else if (ua.includes('Android')) os = 'Android';
+    else if (ua.includes('Linux')) os = 'Linux';
+    else if (ua.includes('CrOS')) os = 'Chrome OS';
+
+    // Device Type Detection
+    const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(ua);
+    const isTablet = /(ipad|tablet|(android(?!.*mobile))|(windows(?!.*phone)(.*touch)))/i.test(ua);
+    const deviceType = isTablet ? 'Tablet' : isMobile ? 'Mobile' : 'Desktop';
+
+    // Browser Detection
+    let browser = 'Unknown Browser';
+    if (ua.includes('Edg/')) browser = 'Microsoft Edge';
+    else if (ua.includes('Chrome/') && !ua.includes('Edg/')) browser = 'Google Chrome';
+    else if (ua.includes('Safari/') && !ua.includes('Chrome/')) browser = 'Apple Safari';
+    else if (ua.includes('Firefox/')) browser = 'Mozilla Firefox';
+
+    // URL Query Parameters / UTM tags
+    const urlParams = new URLSearchParams(window.location.search);
+
+    return {
+      // IP & Geolocation Metadata
+      ...ipInfo,
+
+      // Device & OS Hardware Specs
+      operatingSystem: os,
+      deviceType: deviceType,
+      browserName: browser,
+      userAgent: ua,
+      userLanguage: navigator.language || (navigator.languages ? navigator.languages.join(',') : 'N/A'),
+      platform: navigator.platform || 'N/A',
+      maxTouchPoints: navigator.maxTouchPoints || 0,
+      hasTouchSupport: (navigator.maxTouchPoints > 0 || 'ontouchstart' in window) ? 'Yes' : 'No',
+
+      // Display & Viewport Geometry
+      screenResolution: `${window.screen.width}x${window.screen.height}`,
+      availableScreenResolution: `${window.screen.availWidth}x${window.screen.availHeight}`,
+      viewportSize: `${window.innerWidth}x${window.innerHeight}`,
+      screenColorDepth: `${window.screen.colorDepth}-bit`,
+      devicePixelRatio: window.devicePixelRatio || 1,
+      orientation: screen.orientation?.type || (window.innerWidth > window.innerHeight ? 'landscape' : 'portrait'),
+
+      // Hardware Capabilities
+      hardwareCpuCores: (navigator as any).hardwareConcurrency || 'N/A',
+      deviceMemoryEstimate: (navigator as any).deviceMemory ? `${(navigator as any).deviceMemory} GB` : 'N/A',
+      connectionType: (navigator as any).connection?.effectiveType || 'N/A',
+      onlineStatus: navigator.onLine ? 'Online' : 'Offline',
+      cookiesEnabled: navigator.cookieEnabled ? 'Yes' : 'No',
+
+      // Date, Time & Timezone Context
+      submittedAtIso: new Date().toISOString(),
+      submittedAtLocal: new Date().toLocaleString('en-AU', { timeZoneName: 'short' }),
+      timestampMs: Date.now(),
+      timezone: Intl.DateTimeFormat().resolvedOptions().timeZone || 'N/A',
+      timezoneOffsetMinutes: new Date().getTimezoneOffset(),
+
+      // Web Analytics & Referrer Context
+      sourcePage: 'Referral Partner Program Page',
+      pageUrl: window.location.href,
+      pagePath: window.location.pathname,
+      pageTitle: document.title,
+      referrerUrl: document.referrer || 'Direct / Bookmark',
+      utmSource: urlParams.get('utm_source') || 'N/A',
+      utmMedium: urlParams.get('utm_medium') || 'N/A',
+      utmCampaign: urlParams.get('utm_campaign') || 'N/A',
+      utmTerm: urlParams.get('utm_term') || 'N/A',
+      utmContent: urlParams.get('utm_content') || 'N/A',
+      gclid: urlParams.get('gclid') || 'N/A',
+      fbclid: urlParams.get('fbclid') || 'N/A',
+    };
+  };
+
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!formData.fullName || !formData.email || !formData.phone) {
@@ -89,7 +202,11 @@ export const ReferralProgram: React.FC = () => {
     setIsSubmitting(true);
     trackEvent('Form_Interaction', 'submit_attempt', formData.partnerType);
 
+    // Capture maximum enriched telemetry
+    const telemetry = await getEnhancedTelemetry();
+
     const payload = {
+      // User Form Fields
       fullName: formData.fullName,
       companyName: formData.companyName || 'N/A',
       email: formData.email,
@@ -98,12 +215,13 @@ export const ReferralProgram: React.FC = () => {
       primaryRole: formData.partnerType === 'Other' ? `Other: ${formData.otherPartnerType}` : formData.partnerType,
       howDidYouHearAboutUs: formData.howDidYouHear === 'Other' ? `Other: ${formData.otherHowDidYouHear}` : formData.howDidYouHear,
       referralStrategy: formData.referralStrategy || 'N/A',
-      submittedAt: new Date().toISOString(),
-      sourcePage: 'Referral Partner Program Page',
+
+      // Full Client System & Network Telemetry
+      ...telemetry
     };
 
     try {
-      // Send clean JSON payload to Zapier Webhook
+      // Send enriched JSON payload to Zapier Webhook
       await fetch('https://hooks.zapier.com/hooks/catch/15787738/460so83/', {
         method: 'POST',
         headers: {
@@ -601,7 +719,7 @@ export const ReferralProgram: React.FC = () => {
                   <span>Partner Terms & Payment Schedule</span>
                 </div>
                 <h2 className="text-2xl sm:text-3xl font-black text-[#ffd700]">
-                  Transparent Monthly Payout Process
+                  Transparent Monthly Payout & GST Guidelines
                 </h2>
                 <p className="text-gray-300 text-xs sm:text-sm font-medium mt-2">
                   We keep accounting simple, predictable, and fully transparent.
@@ -630,10 +748,58 @@ export const ReferralProgram: React.FC = () => {
                 </div>
               </div>
 
+              {/* GST & INVOICE CALCULATION RULES CARD */}
+              <div className="mt-8 bg-gray-800/90 rounded-2xl p-6 sm:p-8 border border-gray-700 space-y-4 text-left">
+                <div className="flex items-center gap-2 text-[#ffd700] font-black text-sm uppercase tracking-wider">
+                  <Calculator className="w-4.5 h-4.5 text-amber-400" />
+                  <span>GST & Invoice Calculation Breakdown</span>
+                </div>
+                <p className="text-xs sm:text-sm text-gray-200 leading-relaxed font-medium">
+                  All Review Automation client subscription prices are <strong>inclusive of GST</strong> (e.g. Starter Plan is $110/week incl. GST = $100 ex-GST + $10 GST). How you structure your 20% commission invoice depends on your GST registration status:
+                </p>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+                  {/* Option A: Not Registered for GST */}
+                  <div className="bg-gray-900/90 p-5 rounded-xl border border-gray-700 space-y-2">
+                    <div className="text-xs font-black text-amber-400 uppercase tracking-wide flex items-center gap-1.5">
+                      <span className="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span>
+                      <span>If You Are NOT Registered for GST</span>
+                    </div>
+                    <p className="text-xs text-gray-300 leading-relaxed font-medium">
+                      Take out the GST component from the total price and invoice 20% of the ex-GST base amount.
+                    </p>
+                    <div className="bg-black/50 p-3 rounded-lg border border-gray-800 font-mono text-[11px] text-amber-200 space-y-1">
+                      <div>Client Price: $110 incl. GST ($100 ex-GST)</div>
+                      <div>Your Invoice: 20% of $100 = <strong className="text-amber-300">$20.00 Total</strong></div>
+                    </div>
+                  </div>
+
+                  {/* Option B: Registered for GST */}
+                  <div className="bg-gray-900/90 p-5 rounded-xl border border-gray-700 space-y-2">
+                    <div className="text-xs font-black text-emerald-400 uppercase tracking-wide flex items-center gap-1.5">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 inline-block"></span>
+                      <span>If You ARE Registered for GST</span>
+                    </div>
+                    <p className="text-xs text-gray-300 leading-relaxed font-medium">
+                      Send us an invoice for 20% of the entire price plus 10% GST added on top.
+                    </p>
+                    <div className="bg-black/50 p-3 rounded-lg border border-gray-800 font-mono text-[11px] text-emerald-200 space-y-1">
+                      <div>Client Price: $110 incl. GST</div>
+                      <div>Your Invoice: $20 + $2 GST = <strong className="text-emerald-300">$22.00 Total</strong></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div className="text-[12px] text-gray-300 font-medium pt-3 border-t border-gray-700/80 flex items-center gap-2">
+                  <Mail className="w-4 h-4 text-amber-400 shrink-0" />
+                  <span>Send all monthly invoices directly to: <strong className="text-white underline">info@reviewautomation.com.au</strong></span>
+                </div>
+              </div>
+
               <div className="mt-8 pt-6 border-t border-gray-700/80 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-300 font-medium">
                 <div className="flex items-center gap-2">
                   <Lock className="w-4 h-4 text-emerald-400 shrink-0" />
-                  <span>Commissions guaranteed for up to 12 months (52 weeks) per client.</span>
+                  <span>Commissions guaranteed for up to 12 months (52 weeks) per referred client.</span>
                 </div>
                 <div className="text-amber-400 font-bold">
                   Questions? info@reviewautomation.com.au
@@ -877,6 +1043,16 @@ export const ReferralProgram: React.FC = () => {
                       </>
                     )}
                   </button>
+                </div>
+
+                <div className="p-3.5 bg-amber-50/80 border border-amber-200/80 rounded-xl text-xs text-amber-950 font-medium space-y-1 text-center">
+                  <div className="font-bold flex items-center justify-center gap-1.5 text-amber-900">
+                    <Calculator className="w-3.5 h-3.5 text-amber-700" />
+                    <span>Monthly Invoicing & GST Terms</span>
+                  </div>
+                  <p className="text-[11px] text-amber-900/90 leading-relaxed">
+                    All client prices are inclusive of GST. If registered for GST, invoice 20% on the gross total ($22/wk on $110 plan). If not registered for GST, invoice 20% on the ex-GST base ($20/wk on $110 plan). Send invoices to <strong>info@reviewautomation.com.au</strong> at the end of each month.
+                  </p>
                 </div>
 
                 <div className="text-center text-xs text-gray-500 font-medium pt-2 flex items-center justify-center gap-1.5">

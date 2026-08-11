@@ -1,6 +1,7 @@
 import React from 'react';
 import { ArrowLeft, CheckCircle2, ShieldCheck } from 'lucide-react';
 import { useSeo } from '../lib/useSeo';
+import { GoogleText } from '../components/GoogleText';
 
 export const AcccCompliance: React.FC = () => {
   useSeo({
@@ -30,7 +31,7 @@ export const AcccCompliance: React.FC = () => {
               <ShieldCheck className="w-6 h-6 text-emerald-700" />
             </div>
             <div>
-              <h1 className="text-2xl sm:text-3xl font-extrabold text-[#404040]">ACCC & Google Compliance Statement</h1>
+              <h1 className="text-2xl sm:text-3xl font-extrabold text-[#404040]">ACCC & <GoogleText /> Compliance Statement</h1>
               <p className="text-xs text-gray-500 font-semibold">Review Automation Australia • A venture of Dictate Digital Pty Ltd (ABN 98 665 807 705)</p>
             </div>
           </div>

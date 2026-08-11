@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Calendar, ArrowRight } from 'lucide-react';
 import { trackEvent } from '../lib/analytics';
 import { BrushHighlight } from './BrushHighlight';
+import { GoogleText } from './GoogleText';
 
 export const Hero: React.FC = () => {
   const [scrollY, setScrollY] = useState(0);
@@ -46,7 +47,7 @@ export const Hero: React.FC = () => {
 
         {/* H1 Headline */}
         <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold text-[#404040] leading-tight mb-6" style={{ letterSpacing: '-0.02em' }}>
-          Build a 5-Star Google Reputation—<BrushHighlight variant="swipe" color="#ffd700">On Autopilot.</BrushHighlight>
+          Build a 5-Star <GoogleText /> Reputation—<BrushHighlight variant="swipe" color="#ffd700">On Autopilot.</BrushHighlight>
         </h1>
 
         {/* Subheadline */}

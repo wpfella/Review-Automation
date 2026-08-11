@@ -1,6 +1,7 @@
 import React from 'react';
 import { UserCheck, AlertTriangle, TrendingDown, ShieldCheck, Mail, MessageSquare } from 'lucide-react';
 import { BrushHighlight } from './BrushHighlight';
+import { GoogleText } from './GoogleText';
 
 export const ProblemSection: React.FC = () => {
   return (
@@ -10,7 +11,7 @@ export const ProblemSection: React.FC = () => {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-14">
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#404040] tracking-tight leading-tight mb-4">
-            You do <BrushHighlight variant="underline" color="#ffd700">incredible work</BrushHighlight>. Does your Google page actually reflect it?
+            You do <BrushHighlight variant="underline" color="#ffd700">incredible work</BrushHighlight>. Does your <GoogleText /> page actually reflect it?
           </h2>
           <p className="text-base sm:text-lg text-[#404040]/90 font-normal leading-relaxed">
             Most local businesses lose tens of thousands of dollars each year to competitors with inferior service, simply because those competitors have more fresh 5-star reviews. Here is why:
