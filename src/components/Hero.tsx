@@ -94,16 +94,16 @@ export const Hero: React.FC = () => {
         {/* Trust bullet line underneath */}
         <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-extrabold text-gray-700">
           <span className="flex items-center gap-1.5">
-            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> No setup fee
+            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> Automated SMS & email
+          </span>
+          <span className="flex items-center gap-1.5">
+            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> Direct Google review link
+          </span>
+          <span className="flex items-center gap-1.5">
+            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> Works with your software
           </span>
           <span className="flex items-center gap-1.5">
             <Check className="w-4 h-4 text-emerald-600 shrink-0" /> No long-term contract
-          </span>
-          <span className="flex items-center gap-1.5">
-            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> Automated SMS & Email
-          </span>
-          <span className="flex items-center gap-1.5">
-            <Check className="w-4 h-4 text-emerald-600 shrink-0" /> Genuine customer feedback
           </span>
         </div>
 

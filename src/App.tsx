@@ -13,6 +13,8 @@ import { useSeo } from './lib/useSeo';
 
 // Lazy-loaded pages & sections for bundle splitting
 const ProblemSection = lazy(() => import('./components/ProblemSection').then(m => ({ default: m.ProblemSection })));
+const HowItWorks = lazy(() => import('./components/HowItWorks').then(m => ({ default: m.HowItWorks })));
+const ComplianceSection = lazy(() => import('./components/ComplianceSection').then(m => ({ default: m.ComplianceSection })));
 const IndustryRoiSection = lazy(() => import('./components/IndustryRoiSection').then(m => ({ default: m.IndustryRoiSection })));
 const PricingSection = lazy(() => import('./components/PricingSection').then(m => ({ default: m.PricingSection })));
 const FaqSection = lazy(() => import('./components/FaqSection').then(m => ({ default: m.FaqSection })));
@@ -141,9 +143,19 @@ export default function App() {
 
           {/* Lazy Loaded Sections wrapped in Suspense */}
           <Suspense fallback={<SectionFallback />}>
-            {/* Problem / Silent Revenue Leak Section */}
+            {/* Problem / Review Request Gap Section */}
             <ScrollReveal delayMs={100}>
               <ProblemSection />
+            </ScrollReveal>
+
+            {/* 5-Step How It Works Visual Sequence */}
+            <ScrollReveal delayMs={100}>
+              <HowItWorks />
+            </ScrollReveal>
+
+            {/* Compliance & Trust Section */}
+            <ScrollReveal delayMs={100}>
+              <ComplianceSection />
             </ScrollReveal>
 
             {/* Industry Specific ROI & Benefit Engine */}
